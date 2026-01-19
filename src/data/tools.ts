@@ -305,7 +305,21 @@ export const tools: Tool[] = [
         featured: false,
         pricing: "freemium",
         tags: ["automation", "workflow", "low-code"],
+
+        
     },
+
+    {
+  id: "beautiful-ai",
+  name: "Beautiful.ai",
+  description: "An AI-powered presentation tool that automatically applies design rules to your slides in real-time.",
+  category: "productivity",
+  url: "https://www.beautiful.ai/",
+  icon: "Presentation",
+  featured: true,
+  pricing: "freemium",
+  tags: ["Presentations", "AI Design", "Automation"]
+}
 ];
 
 // ============================================================================
