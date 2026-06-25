@@ -285,6 +285,17 @@ export const tools: Tool[] = [
         tags: ["research", "notes", "rag"],
     },
     {
+        id: "remio",
+        name: "Remio",
+        description: "Local-first AI memory and personal knowledge base that parses files, webpages, recordings, emails, messages, images, and notes into local indexes for focused context retrieval.",
+        category: "productivity",
+        url: "https://remio.ai/",
+        icon: "Database",
+        featured: false,
+        pricing: "freemium",
+        tags: ["memory", "knowledge-base", "local-first"],
+    },
+    {
         id: "zenmux",
         name: "ZenMux",
         description: "Unified API gateway and orchestration platform for accessing and co-scheduling multiple AI models.",
